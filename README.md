@@ -19,7 +19,7 @@
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&disable_animations=true&v=5" alt="Top Languages" />
 </div>
 
-
+<br>
 
 Здесь собрано моё портфолио Go-разработчика: микросервисный проект DropPlatform, 200+ решённых задач по Go и SQL, сертификаты Яндекс Лицея и наработки по AI-Assisted Engineering.
 
