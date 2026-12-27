@@ -15,11 +15,11 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/EgorGo-dev/EgorGo-dev)](https://github.com/EgorGo-dev/EgorGo-dev)
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true&count_private=true&v=4" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true&count_private=true&v=3" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=web-layers&show_icons=true&theme=radical&hide_title=true&count_private=true&disable_animations=true&v=6" alt="GitHub Stats" />
+  <br>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&disable_animations=true&v=5" alt="Top Languages" />
 </div>
 
-<br>
 
 Здесь собрано моё портфолио Go-разработчика: микросервисный проект DropPlatform, 200+ решённых задач по Go и SQL, сертификаты Яндекс Лицея и наработки по AI-Assisted Engineering.
 
